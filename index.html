@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>>Q3 Skills Test</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100%;
+    color: white;
+    background-image: url('ST_Q3_BG.png');
+    background-size: cover;
+
+.logo img {
+    height: 50px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+}
+
+.nav-links a, .nav-auth a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.btn-create {
+    background: #4285f4;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.registration-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container2 {
+    background: rgba(0, 0, 0, 0.538);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    display: grid;
+    padding: 40px;
+    width: 800px;
+    gap: 30px;
+}
+
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+    border: 3px solid white;
+    margin-bottom: 20px;
+}
+
+.avatar-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.form-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="text"], input[type="email"], input[type="password"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.btn-upload, .btn-submit {
+    background: #1a203f;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    color: white;
+}
+
+.btn-cancel {
+    background: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+
+        <nav class="navbar">
+            <div class="logo"><img src="https://files.orangeapps.ph/disk001/School_Files/1/school-69/school_profile/1724046771-1024.png"></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html">Fare Matrix</a>
+                <a href="index.html">Schedule</a>
+                <a href="index.html">Help</a>
+            </div>
+            <div class="nav-auth">
+                <a href="index.html">Book Now</a>
+                <button class="btn-create">Create Account</button>
+          
+        </nav>
+
+        <div class="registration-container">
+            <div class="container2">
+                <div class="profile-section">
+                    <div class="avatar-circle">
+                        <img src="https://i.pinimg.com/736x/8d/2b/ee/8d2bee5caa349cca166838f1b55390d1.jpg" style="border-radius: 100px;">
+                    </div>
+                    <div class="upload-controls">
+                        <input type="file" id="file-input">
+                        <button class="btn-upload">Upload Photo</button>
+                    </div>
+                </div>
+
+                <form class="form-section">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Age</label>
+                            <input type="number">
+                        </div>
+                        <div class="input-group">
+                            <label>Contact Number</label>
+                            <input type="text">
+                        </div>
+                    </div>
+
+                    <label>Email</label>
+                    <input type="email">
+
+                    <label>Enter your username</label>
+                    <input type="text">
+
+                    <label>Enter your password</label>
+                    <input type="password">
+
+                    <div class="terms">
+                        <input type="checkbox" id="terms">
+                        <label for="terms" style="color: aliceblue;">I accept the <a href="index.html">Terms of Use and Privacy Policy</a></label>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Create my account</button>
+                    <button type="button" class="btn-cancel">Cancel</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
